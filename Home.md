@@ -1,1 +1,1 @@
-Welcome to the augmend-dev-docs wiki!
+Welcome to the Augmend Developer Documentation wiki!
