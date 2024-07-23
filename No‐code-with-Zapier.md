@@ -2,7 +2,11 @@ If you use Zapier workflows we offer a no code alternative as well.
 
 <img width="600" alt="Example Zap" src="https://github.com/user-attachments/assets/ee7835e5-2417-4c3f-8966-f6a088544a52">
 
-Any video file can be uploaded to Augmend, and the easiest way to get videos into Zapier for testing is by watching a Google Drive or Dropbox folder for new files. 
+Any video file can be uploaded to Augmend, and the easiest way to get videos into Zapier for testing is by watching a Google Drive or Dropbox folder for new files.
+
+
+***
+
 
 1. First you will need a [Zapier account](https://zapier.com/page/welcome-start/) and after use the following link to add the Augmend Zap, which is currently in [private beta](https://help.zapier.com/hc/en-us/articles/8496312360461-Use-private-apps-with-Zapier): 
 
