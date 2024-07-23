@@ -1,5 +1,3 @@
-# Video Upload API Documentation
-
 ## Endpoint: `/api/v0/upload-video-file`
 
 This API endpoint is designed to handle video file uploads. It supports POST requests for uploading video files along with metadata.
