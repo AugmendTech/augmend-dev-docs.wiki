@@ -8,8 +8,10 @@ This API endpoint is designed to handle video file uploads. It supports POST req
 
 ### Authorization
 
-This endpoint requires authorization. You must provide a valid authentication token or an API key with the "video-upload" permission.
+This endpoint requires authorization. You must provide a valid authentication token or [an API key](https://github.com/AugmendTech/augmend-dev-docs/wiki/Manage-API-Keys).
 You must include an [`Authorization` header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Authorization) in your request with the [`Bearer` authorization scheme](https://datatracker.ietf.org/doc/html/rfc6750#section-2.1).
+
+To create an API Key, follow the instructions here: https://github.com/AugmendTech/augmend-dev-docs/wiki/Manage-API-Keys
 
 #### Example
 ```
