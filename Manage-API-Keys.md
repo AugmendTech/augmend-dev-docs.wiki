@@ -19,7 +19,7 @@ Expired keys are removed automatically.
 1. The new API key will be displayed in the Show API Key Modal. Make sure to copy and save your API key in a secure location as it will not be shown again.
     <img width="700" alt="image" src="https://github.com/user-attachments/assets/196db5d1-c81e-4fff-8c95-23b09213f17d">
 
-    ### ⚠️ Important: Your API Key will only be visible this one time, copy it to your clipboard and use it the application requesting permissions (e.g. Zapier). Once the modal is closed you will not be able to view the key again.
+    ### ⚠️ Important: Your API Key will only be visible this one time, copy it to your clipboard and use it the application requesting permissions (e.g. Zapier, or [Video Upload API](https://github.com/AugmendTech/augmend-dev-docs/wiki/Video-Upload-API-Documentation)). Once the modal is closed you will not be able to view the key again.
 
 ## Deleting API Keys
 
