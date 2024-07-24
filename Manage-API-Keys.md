@@ -2,6 +2,9 @@
 
 API keys on Augmend.com allow developers to authenticate and interact with Augmend's APIs securely. Each API key is unique and provides access based on the permissions assigned to it.
 
+## Perquisite
+Create an Augmend account [here](https://augmend.com/signin). 
+
 ## Viewing API Keys
 Navigate to the API Keys section in [your account settings](https://augmend.com/settings) (https://augmend.com/settings). The API Keys Table will display entries for all your existing non-expired API keys along with their descriptions. Note that the actual keys are not visible, only the creation date, expiration date and description.
 
