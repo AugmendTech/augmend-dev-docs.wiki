@@ -29,7 +29,7 @@ Any video file can be uploaded to Augmend, and the easiest way to get videos int
 
     <img width="600" alt="Adding API Key to Augmend Zap" src="https://github.com/user-attachments/assets/1bfba485-6072-4980-a260-00879ae7c0a3">
 
-5. Once authentication is configured, you can set up the file upload. The “Video Name” field will be used as the initial name for the video on Augmend, but a new title will be generated once the video has been fully processed.
+5. Once authentication is configured, you can set up the [file upload](https://help.zapier.com/hc/en-us/articles/8496288813453-Send-files-in-Zaps). The “Video Name” field will be used as the initial name for the video on Augmend, but a new title will be generated once the video has been fully processed.
 
     <img width="600" alt="Configuring Title and Video File Source" src="https://github.com/user-attachments/assets/10599d35-5dc5-4316-84ed-6d6d6633d8d6">
 
