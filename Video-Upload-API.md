@@ -24,7 +24,7 @@ The request body must be a JSON object containing the following fields:
 
 - `name` (optional): The name of the video. If not provided, a unique ID will be generated and used as the name.
 - `downloadUrl` (required): The URL from which the video can be downloaded, this must be publicly accessible.
-- `callbackUrl` (required): A URL to which a callback will be sent after the video upload process is completed, this must be publicly accessible.
+- `callbackUrl` (required): A URL to which a callback will be sent after the video upload process is completed, this must be publicly accessible. Callback's requests POST body looks like [this](https://github.com/AugmendTech/augmend-dev-docs/wiki/Video-Upload-API#callback-request).
 
 #### Example
 ```json
