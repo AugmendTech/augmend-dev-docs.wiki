@@ -7,6 +7,7 @@ Any video file can be uploaded to Augmend, and the easiest way to get videos int
 
 ***
 
+0. Perquisite: Create an Augmend account [here](https://augmend.com/signin). 
 
 1. First you will need a [Zapier account](https://zapier.com/page/welcome-start/) and after use the following link to add the Augmend Zap, which is currently in [private beta](https://help.zapier.com/hc/en-us/articles/8496312360461-Use-private-apps-with-Zapier): 
 
